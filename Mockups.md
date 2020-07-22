@@ -14,7 +14,7 @@
 ![All drafted posts](https://user-images.githubusercontent.com/58026823/88018274-0711a400-cb45-11ea-9abd-3da70bead6c8.jpg)
 
 # Preview the post
-![Preview page for adding tags](https://user-images.githubusercontent.com/58026823/88018786-062d4200-cb46-11ea-954e-f1fdfd62b7c2.jpg)
+![Preview page for adding tags](https://user-images.githubusercontent.com/58026823/88139586-9f735b80-cc0d-11ea-8fa5-c804507eb94a.jpg)
 
 # Published posts
 ![Published posts](https://user-images.githubusercontent.com/58026823/88018791-07f70580-cb46-11ea-8030-18f5dc828bd4.jpg)
