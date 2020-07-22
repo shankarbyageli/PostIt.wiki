@@ -10,11 +10,11 @@
 # New Story
 ![Edit page for new story](https://user-images.githubusercontent.com/58026823/88018366-37f1d900-cb45-11ea-9d9c-8d746322bacd.jpg)
 
-# Drafted post
-![All drafted posts](https://user-images.githubusercontent.com/58026823/88018274-0711a400-cb45-11ea-9abd-3da70bead6c8.jpg)
-
 # Preview the post
 ![Preview page for adding tags](https://user-images.githubusercontent.com/58026823/88139586-9f735b80-cc0d-11ea-8fa5-c804507eb94a.jpg)
+
+# Drafted post
+![All drafted posts](https://user-images.githubusercontent.com/58026823/88018274-0711a400-cb45-11ea-9abd-3da70bead6c8.jpg)
 
 # Published posts
 ![Published posts](https://user-images.githubusercontent.com/58026823/88018791-07f70580-cb46-11ea-8030-18f5dc828bd4.jpg)
