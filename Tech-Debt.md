@@ -20,4 +20,4 @@
    Instead of using available pug template we are creating html again in the frontend. We can use pug template to render that html.
 
 * #### Error handling in the handlers 
-   We are not handling the database errors in the handlers. Right now there is no way in the frontend to know whether database operation is failing 
+   We need to handle the database errors in the handlers.
