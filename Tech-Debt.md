@@ -16,7 +16,7 @@
 * #### Inconsistent mocking in tests
     While testing the database, we are using javascript objects to mock db functions. In some places we are using sinon for mocking. We can make mocking consistent by using sinon everywhere.
 
-* #### Generating html in frontend 
+* #### Regenerating html in frontend 
    Instead of using available pug template we are creating html again in the frontend. We can use pug template to render that html.
 
 * #### Error handling in the handlers 
