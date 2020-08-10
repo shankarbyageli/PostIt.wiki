@@ -1,9 +1,6 @@
 *  #### Too many query strings  
     With each new feature database queries are increasing, it is difficult to manage those many queries. So there should be a mechanism to build and manage the queries 
 
-* #### Storing data in files 
-    Sqlite3 is file based database system, if we host it on the heroku it won’t be able to persist the data for longer duration, so we need a persistent way to store data. We can use client-server database system.
-
 * #### Redundancy of functions in the frontend 
     some functions in the frontend are getting repeated, instead make the generic functions in order to avoid the repetition.
 
